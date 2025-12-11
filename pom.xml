@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.royalspring</groupId>
-	<artifactId>0002_jasperreports_master_template</artifactId>
+	<artifactId>jasperReport_ContratoTrabajoSimple</artifactId>
 	<version>v1.0.0</version>
-	<name>0002_jasperreports_master_template</name>
+	<name>jasperReport_ContratoTrabajoSimple</name>
 	<description>Tutorial JasperReports con springboot 4</description>
 	<url/>
 	<licenses>
